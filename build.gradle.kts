@@ -11,11 +11,16 @@ application {
 }
 
 dependencies {
+    
     implementation(libs.ktor.server.core)
     implementation(libs.ktor.server.netty)
     implementation(libs.logback.classic)
-    implementation(libs.ktor.server.core)
     implementation(libs.ktor.server.config.yaml)
-    testImplementation(libs.ktor.server.test.host)
-    testImplementation(libs.kotlin.test.junit)
+
+   
+    testImplementation("io.ktor:ktor-server-tests-jvm:2.3.11") 
+    testImplementation("org.jetbrains.kotlin:kotlin-test-junit:1.9.24") 
+    testImplementation("io.ktor:ktor-client-content-negotiation:2.3.11") 
 }
+
+
